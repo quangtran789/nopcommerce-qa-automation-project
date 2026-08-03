@@ -87,6 +87,18 @@ Automation focuses on:
 - End-to-end business workflows
 - Critical functional test cases
 
+
+
+All identified defects will be documented with:
+
+- Summary
+- Steps to Reproduce
+- Expected Result
+- Actual Result
+- Severity
+- Priority
+- Screenshots (if applicable)
+
 ## 5. Test Environment
 
 ## 6. Test Deliverables
