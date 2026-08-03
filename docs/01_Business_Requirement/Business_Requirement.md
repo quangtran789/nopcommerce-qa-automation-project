@@ -5,9 +5,12 @@
 | Item | Value |
 |------|------|
 | Project Name | nopCommerce QA Automation Project |
+| Application Name | nopCommerce Demo Store |
 | Domain | E-Commerce |
 | Application Type | Web Application |
-| Target Users | Customers |
+| Target Users | Guest Users, Registered Customers |
+| Testing Type | Manual Testing & Automation Testing |
+| Purpose | Build a complete QA portfolio project covering requirement analysis, manual testing, automation testing, performance testing, and CI/CD. |
 
 ## System Overview
 
